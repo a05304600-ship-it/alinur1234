@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>fork</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            /* overflow-wrap: anywhere; */
+        }
+        body{ 
+            position: relative;
+        }
+        header {
+            position: sticky;
+        }
+        .bmw {
+            font-size: 30px;
+            color: black;
+            margin: 20px 250px;
+            position: fixed;
+        }
+        .article {
+            color: black;
+            background-color: aliceblue;
+            width: 500px;
+            margin: 0 auto;
+            font-size: 50px;
+            justify-content: center;
+            text-align: center;
+            
+        }
+        naim {
+            display: flex;
+        }
+        main {
+            width: 50px;
+            margin: 150px auto;
+        }
+        .conteiner {
+            display: flex;
+            justify-content: start;
+            text-align: start;
+            font-size: 25px;
+        }
+        .left {
+            width: 90%;
+            height: 350px;
+            font-size: 28px;
+        }
+        
+        .sdf {
+            background: url(https://media.carsandbids.com/cdn-cgi/image/width=768,quality=70/20309e251cb7341d1fb94cb5d4546882260d2202/photos/2022BMWM520260213006jpg/edit/RNemD.jpg?t=177152647190) no-repeat;
+        }
+        .price {
+            color: gold;
+            font-size: 35px;
+            margin-bottom: 30px;
+            
+        }
+        .amage-conteiner {
+            width: 60%;
+            min-height: auto;
+            background-size: 700px; 
+        }
+        .cont {
+            font-size: 10px;
+            
+        }
+         .sneakers-container {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 370px;
+        }
+        .sneaker-container {
+            width: 370px;
+            border-radius: 12px;
+            box-shadow: 12px 12px rgb(101,101,101);
+            margin-bottom: 32px;
+            height: 400px;
+        }
+        .sneaker-name {
+            padding-left: 16px;
+            font-weight: bold;
+            font-size: 24px;
+            color: royalblue;
+            text-shadow: 2px 2px;
+        }
+        .sneaker-price {
+            padding-left: 16px;
+            margin: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            color:  darkorange;
+            text-shadow: 2px 2px rgba(101,101,101);
+        }
+        .sneaker-price {
+            color: gold;
+        }
+        .img-conteiner {            
+            height: 75%;
+            border-radius: 12px 12px 0px 0px;
+            background-size: cover !important;
+            background-position: center !important;
+            background-repeat: no-repeat !important;
+            margin-bottom: 8px;        
+        }
+        .img1 {
+            background: url(https://bmw-center.kg/storage/models/01KFWG752J76CGBRQXKSZC837W.jpg) no-repeat;
+        }
+        .img2 {
+            background: url(https://bmw-center.kg/storage/models/01KFWF2KQDZ7QNW74ARF77RS2Q.jpg);
+        }
+        .img3 {
+            background: url(https://bmw-center.kg/storage/models/01KB12586BXT0Q6A29Z5HXX5K1.jpg);
+        }
+        .rgb {
+            width: 50px;
+            margin: 150px auto;
+        }
+        .kljs {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 370px;
+        }
+        .klj {
+            padding-left: 16px;
+            font-weight: bold;
+            font-size: 24px;
+            color: rgb(52, 224, 33);
+            text-shadow: 2px 2px;
+        }
+        .klj-conteiner{
+            width: 600px;
+            height: 400px;
+            border-radius: 12px;
+            box-shadow: 12px 12px rgba(101,101,101);
+        }
+        .klj-name {
+            padding-left: 16px;
+            font-weight: bold;
+            font-size: 24px;
+            color: rgb(227, 40, 37);
+            text-shadow: 2px 2px;
+        }
+        .klj-price {
+            padding-left: 16px;
+            margin: 5px;
+            font-size: 24px;
+            font-weight: bold;
+            color:  darkorange;
+            text-shadow: 2px 2px rgba(101,101,101);
+        }
+        .klj-price {
+            color: blue;
+        }
+        .wers {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            gap: 20px;
+            width: 370px;
+        }
+        .wer {
+            padding-left: 16px;
+            font-weight: bold;
+            font-size: 24px;
+            color: rgb(52, 224, 33);
+            text-shadow: 2px 2px;
+        }
+        .wer-conteiner{
+            width: 600px;
+            height: 400px;
+            border-radius: 12px;
+            box-shadow: 12px 12px rgba(101,101,101);
+        }
+        .wer-name {
+            padding-left: 16px;
+            font-weight: bold;
+            font-size: 24px;
+            color: rgb(227, 40, 37);
+            text-shadow: 2px 2px;
+        }
+        .wer-price {
+            padding-left: 16px;
+            margin: 5px;
+            font-size: 24px;
+            font-weight: bold;
+            color:  darkorange;
+            text-shadow: 2px 2px rgba(101,101,101);
+        }
+        .wer-price {
+            color: blue;
+        }
+        .img4 {
+            background: url(https://bmw-center.kg/storage/models/01KB11KYS2B17KYRS0KYTQTGZ5.webp);
+        }
+        .img5 {
+            background: url(https://bmw-center.kg/storage/models/01KFWF8ZNQRCW944GESZPNAQWF.jpg);
+        }
+        h7 {
+            line-height: 100px   ;
+            font-size: 60px;
+            justify-content: center;
+            text-align: center;
+            color: black;
+            text-shadow: 1px 5px 5px;
+        }
+        h8 {
+           line-height: 100px   ;
+            font-size: 60px;
+            justify-content: center;
+            text-align: center;
+            color: rgb(0, 0, 0);
+            text-shadow: 1px 5px 5px; 
+        }
+        h9 {
+            line-height: 100px   ;
+            font-size: 60px;
+            justify-content: center;
+            text-align: center;
+            color: black;
+            text-shadow: 1px 5px 5px;
+        }
+        .img6 {
+            background: url(https://bmw-center.kg/storage/models/01KFWNH7JTTSHYX6RW3PQQ02QD.avif);
+        }
+    </style>
+</head>
+<body>
+    <naim>
+    <article class="article">
+            <div class="title">BMW</div>
+            <div class="subtitle">best cars</div>
+    </article>
+    </naim>
+    <header>
+        <div class="bmw">BMW
+            <a href="h1">home</a>
+            <a href="h2">products</a>
+            <a href="h3">new</a>
+            <a href="h4">often</a>
+        </div>
+    </header>
+<div class="conteiner">
+<div class="left">
+    <h9><p>home</p></h9>
+    <h1>BMW-M5</h1>
+    <p>BMW M5 — доработанная подразделением BMW Motorsport версия автомобиля BMW пятой серии. Первое поколение было представлено в 1986 году. Последующие поколения M5 сменялись совместно с каждым поколением автомобилей пятой серии, включающей E34, E39, E60/61, F10, G30. С началом производства модели G60, с 2024 года началось также производство её M-версии.</p></div>
+    <div class="amage-conteiner sdf"></div>
+   
+    </div>
+<div class="cont">
+    <button class="wax discover">discover</button>
+    <button class="wax cart">add to cart</button>
+</div>    
+<div class="price">100 000$</div>
+
+ <main>
+    <h7><p>new</p></h7>
+         <section>
+            <div class="sneakers-container">
+               <div class="sneaker-container">
+                     
+                    <div class="sneaker-name">bmw-i4</div>
+                    <div class="sneaker-price">50000$</div>
+                    <a href="https://bmw.kg/models/i4" class="sneaker-container"></a>
+                    <div class="img-conteiner img1"></div>
+                    
+               </div>
+            </div>
+            <div class="sneakers-container">
+               <div class="sneaker-container">
+                    <div class="img-conteiner img2"></div> 
+                    <div class="sneaker-name">bmw-xm</div>
+                    <div class="sneaker-price">150000$</div>
+                    <a href="https://bmw.kg/models/xm" class="sneaker-container"></a>
+                    
+               </div>
+            </div>
+            <div class="sneakers-container">
+               <div class="sneaker-container">
+                    <div class="img-conteiner img3"></div> 
+                    <div class="sneaker-name">bmw-z4</div>
+                    <div class="sneaker-price">120000$</div>
+                    <a href="https://bmw.kg/models/z4" class="sneaker-container"></a>
+                    
+               </div>
+            </div>
+        </section>
+    </main>
+    <rgb>
+        <h8><p>often</p></h8>
+        <section>
+            <div class="kljs-conteiner">
+                <div class="klj-conteiner">
+                    <div class="img-conteiner img4"><img src="" alt=""></div>
+                    <div class="klj-name">BMW-M4 competition </div>
+                    <div class="klj-price">80000$</div>
+                    <a href="https://bmw.kg/models/m4-competition"class="klj-conteiner"></a>
+                </div>
+            </div>
+        </section>
+    </rgb>
+    <wwj>
+        <section>
+            <div class="wers-conteiner">
+                <div class="wer-conteiner">
+                    <div class="img-conteiner img5"></div>
+                    <div class="wer-name">bmw3</div>
+                    <div class="wer-price">60000$</div>
+                    <a href="https://bmw.kg/models/3"></a>
+                </div>
+            </div>
+        </section>
+    </wwj>
+    <fgh>
+        <section>
+            <div class="img-conteiner img6"></div>
+        </section>
+    </fgh>
+</body>
+</html>
